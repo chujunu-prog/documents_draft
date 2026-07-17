@@ -1,0 +1,6 @@
+{
+  "name": "Aero-Draft AI",
+  "description": "Closed-network technical document draft automation for Hanwha Aerospace mobility systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
